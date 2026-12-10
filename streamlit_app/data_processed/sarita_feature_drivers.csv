@@ -1,0 +1,11 @@
+feature,label,lr_coef,rf_importance,penalty_label
+avg_spend,Avg Ticket ($),0.0,0.0614,L1-Regularized
+dine_in_rate,Dine-In Share,0.0004,0.023,L1-Regularized
+pairing_rate,Food+Drink/Side Pairing,0.1629,0.0501,L1-Regularized
+unique_cats,Canonical Categories Tried,0.1211,0.0626,L1-Regularized
+breakfast_rate,Breakfast Share,0.0398,0.0268,L1-Regularized
+visit_days,Prior Visit Days,0.2385,0.0892,L1-Regularized
+avg_gap,Avg Inter-Visit Gap [Time],-0.0035,0.0682,L1-Regularized
+recency_days,Recency Days [Time],-0.143,0.2696,L1-Regularized
+log_overdue,Log Overdue Ratio [Time],0.0,0.1066,L1-Regularized
+log_recency,Log Recency Days [Time],-0.6304,0.2426,L1-Regularized

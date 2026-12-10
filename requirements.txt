@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+xgboost
+joblib
+mlxtend
+rapidfuzz
+openpyxl
+pyarrow
+gdown
+streamlit
+plotly

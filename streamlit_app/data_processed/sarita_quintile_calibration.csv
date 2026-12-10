@@ -1,0 +1,6 @@
+Quintile,n_cards,mean_est_prob_90d,observed_return_90d,mean_retention_score
+Q1 (Lowest),356,0.0222,0.014,0.1429
+Q2,355,0.0411,0.0225,0.2172
+Q3,355,0.0732,0.0563,0.3063
+Q4,355,0.1464,0.1465,0.4609
+Q5 (Highest),356,0.404,0.3539,0.7274

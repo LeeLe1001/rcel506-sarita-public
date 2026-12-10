@@ -1,0 +1,26 @@
+# OS / Editor artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sensitive local POS exports (available privately via Google Drive archive in README)
+csv/raw_archive/
+csv/people/
+csv/transactions/payments.csv
+csv/transactions/payments.xlsx
+csv/transactions/orders.csv
+csv/transactions/orders.xlsx
+csv/transactions/orders_cleaned_header.csv
+csv/transactions/tenders.csv
+csv/operations/shifts.csv
+csv/operations/printers.csv
+csv/merchant/address.csv
+csv/merchant/gateway.csv
+csv/merchant/merchant.csv
+csv/merchant/merchant-expanded.csv
+csv/merchant/properties.csv
+csv/inventory/tags.csv
+
+# Full backup archives
+*.zip

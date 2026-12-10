@@ -1,0 +1,7 @@
+Model,Train_AUC,Test_AUC,Test_AP,Test_Acc,Precision,Recall,F1
+1. Most-Frequent Dummy,0.5,0.5,0.1187,0.8813,0.0,0.0,0.0
+2. Recency-Only Baseline,0.7515,0.8131,0.3492,0.7856,0.3103,0.6588,0.4219
+3. Tuned Logistic (Pipeline),0.7738,0.8226,0.3864,0.7901,0.3208,0.6872,0.4374
+4. Decision Tree (depth=4),0.8075,0.7285,0.308,0.7383,0.2586,0.6445,0.3691
+5. Random Forest,0.8824,0.8199,0.3843,0.8227,0.3564,0.6114,0.4503
+6. XGBoost,0.8678,0.814,0.3715,0.8087,0.3383,0.6398,0.4426

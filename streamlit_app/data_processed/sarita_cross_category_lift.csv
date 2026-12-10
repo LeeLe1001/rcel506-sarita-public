@@ -1,0 +1,9 @@
+stratum,variety_grp,n_cards,return_rate
+2 Visits (<=120d),1-2 Categories,57,0.193
+2 Visits (<=120d),3+ Categories,214,0.257
+2 Visits (>120d),1-2 Categories,211,0.0427
+2 Visits (>120d),3+ Categories,387,0.0568
+3+ Visits (<=120d),1-2 Categories,23,0.3043
+3+ Visits (<=120d),3+ Categories,311,0.4534
+3+ Visits (>120d),1-2 Categories,82,0.0122
+3+ Visits (>120d),3+ Categories,276,0.1087

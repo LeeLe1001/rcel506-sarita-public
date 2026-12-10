@@ -1,0 +1,12 @@
+record_number,id,labelKey,isQsr,isFsr,isRetail
+1,DINE-IN-TYPE,com.clover.order.type.dine_in,True,True,False
+2,TO-GO-TYPE,com.clover.order.type.to_go,True,True,False
+3,DELIVERY-TYPE,com.clover.order.type.delivery,True,True,False
+4,PICK-UP-TYPE,com.clover.order.type.pick_up,True,True,True
+5,CATERING-TYPE,com.clover.order.type.catering,True,True,False
+6,TABLE-TYPE,com.clover.order.type.table,True,True,False
+7,SHIPPING-TYPE,com.clover.order.type.shipping,False,False,True
+8,CATERING-PICKUP-TYPE,com.clover.order.type.catering_pickup,True,True,False
+9,CATERING-DELIVERY-TYPE,com.clover.order.type.catering_delivery,True,True,False
+10,KIOSK-PICKUP-TYPE,com.clover.order.type.kiosk_pickup,True,True,False
+11,KIOSK-DINEIN-TYPE,com.clover.order.type.kiosk_dinein,True,True,False

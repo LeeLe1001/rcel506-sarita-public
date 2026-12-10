@@ -1,0 +1,8 @@
+record_number,id,labelKey,label,taxable,isDefault,filterCategories,isHidden,fee,minOrderAmount,maxOrderAmount,maxRadius,avgOrderTime,hoursAvailable,isDeleted,systemOrderTypeId
+1,Z42NV3M199VHM,com.clover.order.type.dine_in,Dine in,True,True,False,False,0,0,0,0,0,BUSINESS,False,DINE-IN-TYPE
+2,BKQSBQENNRC30,com.clover.order.type.dine_in,Ventanilla,True,False,False,False,0,0,0,0,0,BUSINESS,False,DINE-IN-TYPE
+3,TG4TSZ4HVB8BC,,Dine In,True,False,False,True,,,,,,ALL,False,
+4,M02ADXBC144K2,,Delivery,True,False,False,True,,,,,,ALL,False,
+5,A5JD60FGGEXK0,,Curbside Pickup,True,False,False,True,,,,,,ALL,False,
+6,W92YGDRQVXM7E,,In-store Pickup,True,False,False,True,,,,,,ALL,False,
+7,9M07FQP2SVAB6,com.clover.order.type.dine_in,To Go,True,False,False,False,0,0,0,0,0,BUSINESS,False,DINE-IN-TYPE
