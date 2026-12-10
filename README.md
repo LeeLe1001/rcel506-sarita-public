@@ -2,14 +2,15 @@
 
 **Team Members:** Le Li · Toavina Andriamanalina · Gisela Velazquez  
 **Client:** Sarita's Authentic Mexican Restaurant (Pasadena, TX)  
-**Data Window:** Clover POS exports (January 2, 2025 - September 8, 2026)
+**Data Window:** Clover POS exports (January 2, 2025 - September 8, 2026)  
+**Live Interactive App (Streamlit):** https://rcel506-sarita.streamlit.app/
 
 > [!IMPORTANT]
-> **Full Repository & Complete Dataset (Including Raw POS Files):**  
-> To protect the restaurant's business confidentiality and customer/employee privacy, sensitive local POS data (such as payment/card records, customer PII, employee/shift credentials, merchant banking/gateway settings, and raw order dumps) are **not uploaded** to this public GitHub repository.  
+> **Quick Access Links:**
+> - **Live Interactive Streamlit App:** 👉 **https://rcel506-sarita.streamlit.app/**
+> - **Full Repository & Complete Dataset (Including Raw POS Files):** 👉 **https://drive.google.com/file/d/1LYVJFa45BEd0qNQ23YQe9nJKirP2en5E/view?usp=sharing**
 >
-> **All complete project files and the entire raw dataset archive can be accessed here:**  
-> 👉 **https://drive.google.com/file/d/1LYVJFa45BEd0qNQ23YQe9nJKirP2en5E/view?usp=sharing**
+> To protect the restaurant's business confidentiality and customer/employee privacy, sensitive local POS data (such as payment/card records, customer PII, employee/shift credentials, merchant banking/gateway settings, and raw order dumps) are **not uploaded** to this public GitHub repository. All complete project files and the entire raw dataset archive can be accessed via the Google Drive link above.
 
 ---
 
